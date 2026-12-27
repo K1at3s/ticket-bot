@@ -1,5 +1,11 @@
 # Discord Ticket Bot
 
+<p align="center">
+  <a href="https://buymeacoffee.com/haki27">
+    <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" height="50">
+  </a>
+</p>
+
 Discord.js + MongoDB ticket bot with an interactive setup wizard, editable multi-block panels, detailed ticket logs, and English/Turkish interfaces.
 
 ## Features
@@ -113,9 +119,3 @@ Tests use mocked Discord/MongoDB interactions.
 ## Security
 
 See [SECURITY.md](SECURITY.md). Keep `.env` private and do not commit secrets.
-
-<p align="center">
-  <a href="https://buymeacoffee.com/haki27">
-    <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" height="50">
-  </a>
-</p>
